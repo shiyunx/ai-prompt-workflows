@@ -1,0 +1,6 @@
+step,minutes_per_case,how_done_now
+Read email and log ticket,5,Manual typing
+Choose category,3,Manual
+Copy details into tracker,4,Copy and paste
+Send acknowledgement,3,Typed reply
+Check for overdue follow-ups,5,Scroll through tracker
