@@ -1,1 +1,13 @@
-
+id,use_case,checklist_item,clear_rule,judgement_needed,risk
+C01,Email priority,Every email has one priority,yes,no,medium
+C02,Email priority,No Urgent email was rated lower,yes,no,high
+C03,Email priority,Reason matches what the email says,no,yes,medium
+C04,Repetitive replies,Reply uses the approved template,yes,no,medium
+C05,Repetitive replies,Reply is approved before sending,yes,no,high
+C06,Repetitive replies,Extra questions are answered,no,yes,medium
+C07,Account verification,Row count matches the approved list,yes,no,high
+C08,Account verification,No repeated user ID,yes,no,medium
+C09,Account verification,Admin accounts have manager approval,yes,no,high
+C10,Account verification,Access is still needed,no,yes,high
+C11,Data handling,No ID numbers in AI input,yes,no,high
+C12,Data handling,Data looks appropriate to share,no,no,high
