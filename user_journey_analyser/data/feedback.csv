@@ -1,1 +1,9 @@
-
+id,step,user_goal,ease_rating,comment
+1,Search route,Find a way to work,4,Route options are easy to find
+2,Search route,Find a way to work,5,Search is quick and clear
+3,Check arrival time,Know when the bus comes,2,Arrival times are not accurate
+4,Check arrival time,Know when the bus comes,3,Text is too small to read outdoors
+5,Pay fare,Pay without trouble,2,Too many steps to pay
+6,Pay fare,Pay without trouble,1,My card was rejected without a reason
+7,Get stop alert,Get off at the right stop,3,Alert is easy to miss on a noisy bus
+8,Get stop alert,Get off at the right stop,4,The reminder is helpful when it works
