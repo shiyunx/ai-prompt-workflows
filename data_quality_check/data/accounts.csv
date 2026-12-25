@@ -1,1 +1,7 @@
-
+user_id,email,created_date,account_status
+1,amy@example.com,2026-01-15,Active
+2,ben@example,2026-02-10,Locked
+3,chloe@example.com,2026-03-05,Active
+3,chloe@example.com,2026-03-05,Active
+4,dan@example.com,05/12/2026,Disabled
+5,eve@example.com,2026-06-20,Deleted
