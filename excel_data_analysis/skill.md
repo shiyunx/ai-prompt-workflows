@@ -1,5 +1,5 @@
 ---
-name: excel-analysis
+name: excel-data-analysis
 description: Summarise a table and answer a question with figures. Use for spreadsheet analysis.
 ---
 
