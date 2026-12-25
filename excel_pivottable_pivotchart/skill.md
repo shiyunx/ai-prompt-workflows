@@ -1,5 +1,5 @@
 ---
-name: excel-pivot
+name: excel-pivottable-pivotchart
 description: Plan and build an Excel PivotTable and PivotChart from tabular data. Use when asked to pivot, group or chart spreadsheet data.
 ---
 
