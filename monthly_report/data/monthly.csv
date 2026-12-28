@@ -1,1 +1,5 @@
-
+measure,sep,oct
+Tickets received,130,222
+Tickets closed,145,324
+Closed within target,104,103
+Open at month end,48,32
