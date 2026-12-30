@@ -6,7 +6,7 @@ Sort and prioritise new tickets
 
 ### Problem
 
-"Tickets are not sorted or organised by priority.
+Tickets are not sorted or organised by priority.
 
 ### Solution
 
@@ -19,7 +19,7 @@ AI (Claude), Microsoft Office
 ### Workflow
 
 1. Export tickets
-2. Classifies
+2. Classify tickets
 3. Checks flags
 4. Route to team
 
