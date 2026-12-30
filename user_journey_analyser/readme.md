@@ -19,7 +19,7 @@ AI (Claude), Microsoft Office
 ### Workflow
 
 1. Collect ease ratings and comments
-2. AI analyses the journey
+2. Analyse the journey
 3. Human reviews the findings
 4. Test design ideas with users
 5. Collect ratings again and compare
