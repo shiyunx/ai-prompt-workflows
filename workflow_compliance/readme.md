@@ -19,7 +19,7 @@ AI (Claude), Microsoft Excel
 ### Workflow
 
 1. List the checklist items
-2. AI sorts them
+2. Sorts the items
 3. Human reviews
 4. Run in shadow mode
 5. Warn or block once results are agreed
